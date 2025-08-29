@@ -1,0 +1,25 @@
+# Build artifacts
+build/
+*.bin
+*.img
+*.o
+*.elf
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Debug files
+*.map
+*.sym
+
+# QEMU/emulator files
+*.log
+*.qcow2
+
+# OS specific files
+.DS_Store
+Thumbs.db
